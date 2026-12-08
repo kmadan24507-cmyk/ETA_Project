@@ -1,0 +1,66 @@
+/* Simple CSS styling used by the CommunityConnect Streamlit website. */
+.stApp {
+    background-color: #f7faf7;
+    color: #24302b;
+}
+
+.hero-box {
+    background: linear-gradient(120deg, #e3f4e9, #f8f5df);
+    padding: 34px;
+    border-radius: 14px;
+    margin-bottom: 22px;
+}
+
+.hero-box h1 {
+    color: #164b38;
+    font-size: 42px;
+    margin: 4px 0 10px 0;
+}
+
+.hero-box p {
+    color: #334b3e;
+    font-size: 17px;
+}
+
+.hero-box .eyebrow {
+    color: #367353;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+[data-testid="stSidebar"] {
+    background-color: #edf5ef;
+}
+
+h2, h3 {
+    color: #164b38;
+}
+
+.stButton button, .stDownloadButton button {
+    background-color: #176b48;
+    color: white;
+    border-radius: 7px;
+    border: 1px solid #176b48;
+}
+
+.stButton button:hover, .stDownloadButton button:hover {
+    background-color: #104b33;
+    color: white;
+    border-color: #104b33;
+}
+
+@media (max-width: 700px) {
+    .hero-box { padding: 22px; }
+    .hero-box h1 { font-size: 30px; }
+}
+
+/* Styles for the optional index.html launcher page. */
+body { margin: 0; font-family: Arial, sans-serif; color: #24302b; background: #f7faf7; line-height: 1.6; }
+.navbar { padding: 14px 7%; background: #164b38; color: white; }
+.navbar h2 { margin: 0; color: white; }
+.hero { padding: 65px 8%; background: linear-gradient(120deg, #e3f4e9, #f8f5df); }
+.hero > div { max-width: 760px; }
+.hero h1 { color: #164b38; font-size: 38px; line-height: 1.15; }
+.hero p { max-width: 720px; }
+code { display: inline-block; padding: 5px 9px; background: white; border: 1px solid #dce8df; border-radius: 5px; }

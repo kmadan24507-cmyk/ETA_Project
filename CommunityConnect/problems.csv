@@ -1,0 +1,10 @@
+id,title,category,location,description,status,suggestions,created_at
+1,Garbage near college,Garbage,Chennai,Waste is collecting near the college entrance.,Pending,Place covered bins|Arrange daily collection,2026-12-01
+2,Water leakage in street,Water,Tambaram,A water pipe is leaking and water is being wasted.,Pending,Inform the water department,2026-12-02
+3,Damaged road,Road,Chengalpattu,A road has potholes that make travel difficult.,Resolved,Request road inspection,2026-12-02
+4,Street light not working,Electricity,Chennai,The streetlight is not working at night.,Pending,Replace the faulty bulb,2026-12-03
+5,Air pollution,Pollution,Tambaram,Smoke from nearby activity is affecting the area.,Resolved,Report the source of smoke,2026-12-04
+6,Garbage near school,Garbage,Chennai,Garbage is not collected near the school.,Pending,Arrange regular collection,2026-12-05
+7,Water shortage,Water,Chengalpattu,Residents are not receiving enough water.,Pending,Check the water supply,2026-12-06
+8,Road potholes,Road,Tambaram,Several potholes are present on the main road.,Resolved,Repair the potholes,2026-12-07
+9,water Overflow,Garbage,Chennai,Water is Wasting,Pending,,2026-12-08 18:32

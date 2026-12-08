@@ -1,25 +1,62 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>CommunityConnect - Start Website</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CommunityConnect</title>
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-  <header class="navbar">
-    <h2>CommunityConnect</h2>
-  </header>
-  <main class="hero">
-    <div>
-      <p class="eyebrow">TOGETHER FOR A BETTER COMMUNITY</p>
-      <h1>One place for reports, AI help and analytics.</h1>
-      <p>The complete interactive website runs through Streamlit so problem reports and dashboard analytics use the same CSV data.</p>
-      <p><strong>To start:</strong> Open this project folder in VS Code, open Terminal and run:</p>
-      <p><code>pip install -r requirements.txt</code></p>
-      <p><code>streamlit run app.py</code></p>
-      <p>Then open <strong>http://localhost:8501</strong> in your browser.</p>
-    </div>
-  </main>
+
+    <header class="navbar">
+        <h2>CommunityConnect</h2>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <h1>Together, We Can Solve Community Problems</h1>
+
+        <p>
+            Report problems in your area, get help from AI
+            and find possible solutions together.
+        </p>
+
+        <a class="start-button" href="http://localhost:8501">
+            Open CommunityConnect
+        </a>
+    </section>
+
+    <section class="about" id="about">
+        <h2>What Can You Do?</h2>
+
+        <div class="features">
+
+            <div class="feature">
+                <h3>Report a Problem</h3>
+                <p>Report problems like road damage, garbage and water issues.</p>
+            </div>
+
+            <div class="feature">
+                <h3>AI Assistant</h3>
+                <p>Get possible solutions and suggestions for community problems.</p>
+            </div>
+
+            <div class="feature">
+                <h3>Dashboard</h3>
+                <p>View reported problems using charts and statistics.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <p>CommunityConnect | Working Together for a Better Community</p>
+    </footer>
+
 </body>
 </html>

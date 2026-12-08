@@ -1,44 +1,68 @@
-def analyze_problem(problem_text):
-    """Return a suggested category and possible actions from keywords."""
-    text = problem_text.lower()
 
-    if "garbage" in text or "waste" in text or "trash" in text:
-        return "Garbage", [
+def analyze_problem(problem):
+
+    problem = problem.lower()
+
+    category = "General"
+
+    solutions = []
+
+    if "garbage" in problem or "waste" in problem or "dustbin" in problem:
+
+        category = "Garbage"
+
+        solutions = [
+            "Place dustbins in important public areas.",
             "Arrange regular garbage collection.",
-            "Place waste bins in suitable public areas.",
-            "Conduct a community cleanliness awareness drive.",
+            "Create awareness about keeping the area clean."
         ]
 
-    if "water" in text or "leakage" in text or "shortage" in text:
-        return "Water", [
+    elif "water" in problem or "leakage" in problem:
+
+        category = "Water"
+
+        solutions = [
             "Inform the local water department.",
-            "Repair damaged pipelines and leaking taps.",
-            "Encourage people to avoid water wastage.",
+            "Repair damaged water pipes.",
+            "Avoid wasting clean water."
         ]
 
-    if "road" in text or "pothole" in text or "street" in text:
-        return "Road", [
-            "Report the damaged road to the local authority.",
-            "Place warning signs near dangerous areas.",
-            "Request repair and regular road inspection.",
+    elif "road" in problem or "pothole" in problem:
+
+        category = "Road"
+
+        solutions = [
+            "Report damaged roads to local authorities.",
+            "Repair potholes to prevent accidents.",
+            "Place warning signs near damaged roads."
         ]
 
-    if "light" in text or "electricity" in text or "power" in text:
-        return "Electricity", [
+    elif "electricity" in problem or "street light" in problem:
+
+        category = "Electricity"
+
+        solutions = [
             "Inform the electricity department.",
-            "Repair or replace faulty streetlights.",
-            "Request regular maintenance checks.",
+            "Repair damaged street lights.",
+            "Check electrical connections for safety."
         ]
 
-    if "pollution" in text or "smoke" in text or "air" in text:
-        return "Pollution", [
-            "Report the source of pollution to the relevant authority.",
-            "Encourage cleaner transport and waste practices.",
-            "Organise an environmental awareness programme.",
+    elif "pollution" in problem or "smoke" in problem:
+
+        category = "Pollution"
+
+        solutions = [
+            "Reduce activities that create pollution.",
+            "Plant more trees in the area.",
+            "Create awareness about environmental protection."
         ]
 
-    return "Other", [
-        "Identify the main cause of the problem.",
-        "Collect suggestions from community members.",
-        "Contact the relevant local authority.",
-    ]
+    else:
+
+        solutions = [
+            "Inform the concerned local department.",
+            "Discuss the problem with community members.",
+            "Work together to find a suitable solution."
+        ]
+
+    return category, solutions

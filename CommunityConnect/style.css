@@ -1,66 +1,108 @@
-/* Simple CSS styling used by the CommunityConnect Streamlit website. */
-.stApp {
-    background-color: #f7faf7;
-    color: #24302b;
+
+/* Main page design */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f8f5;
+    color: #26352b;
 }
 
-.hero-box {
-    background: linear-gradient(120deg, #e3f4e9, #f8f5df);
-    padding: 34px;
-    border-radius: 14px;
-    margin-bottom: 22px;
-}
+/* Navigation bar */
 
-.hero-box h1 {
-    color: #164b38;
-    font-size: 42px;
-    margin: 4px 0 10px 0;
-}
-
-.hero-box p {
-    color: #334b3e;
-    font-size: 17px;
-}
-
-.hero-box .eyebrow {
-    color: #367353;
-    font-size: 12px;
-    font-weight: bold;
-    letter-spacing: 2px;
-}
-
-[data-testid="stSidebar"] {
-    background-color: #edf5ef;
-}
-
-h2, h3 {
-    color: #164b38;
-}
-
-.stButton button, .stDownloadButton button {
-    background-color: #176b48;
+.navbar {
+    background-color: #176b45;
     color: white;
-    border-radius: 7px;
-    border: 1px solid #176b48;
+    padding: 18px 40px;
 }
 
-.stButton button:hover, .stDownloadButton button:hover {
-    background-color: #104b33;
+.navbar h2 {
+    margin: 0;
+}
+
+/* Welcome section */
+
+.hero {
+    text-align: center;
+    padding: 70px 20px;
+    background-color: #e0f2e7;
+}
+
+.hero h1 {
+    font-size: 38px;
+    color: #176b45;
+}
+
+.hero p {
+    font-size: 18px;
+}
+
+/* Button */
+
+.start-button {
+    display: inline-block;
+    background-color: #176b45;
     color: white;
-    border-color: #104b33;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 6px;
+    margin-top: 15px;
 }
 
-@media (max-width: 700px) {
-    .hero-box { padding: 22px; }
-    .hero-box h1 { font-size: 30px; }
+.start-button:hover {
+    background-color: #0d4d30;
 }
 
-/* Styles for the optional index.html launcher page. */
-body { margin: 0; font-family: Arial, sans-serif; color: #24302b; background: #f7faf7; line-height: 1.6; }
-.navbar { padding: 14px 7%; background: #164b38; color: white; }
-.navbar h2 { margin: 0; color: white; }
-.hero { padding: 65px 8%; background: linear-gradient(120deg, #e3f4e9, #f8f5df); }
-.hero > div { max-width: 760px; }
-.hero h1 { color: #164b38; font-size: 38px; line-height: 1.15; }
-.hero p { max-width: 720px; }
-code { display: inline-block; padding: 5px 9px; background: white; border: 1px solid #dce8df; border-radius: 5px; }
+/* About section */
+
+.about {
+    text-align: center;
+    padding: 35px;
+}
+
+/* Feature cards */
+
+.features {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+    flex-wrap: wrap;
+}
+
+.feature {
+    background-color: white;
+    padding: 25px;
+    width: 230px;
+    border-radius: 8px;
+    text-align: center;
+    border: 1px solid #d5e5da;
+}
+
+/* Footer */
+
+footer {
+    background-color: #176b45;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+/* Mobile screen */
+
+@media screen and (max-width: 600px) {
+
+    .hero h1 {
+        font-size: 27px;
+    }
+
+    .features {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .feature {
+        width: 80%;
+    }
+}

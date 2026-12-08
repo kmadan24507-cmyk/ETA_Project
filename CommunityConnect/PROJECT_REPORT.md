@@ -73,8 +73,8 @@ CommunityConnect combines web development, an introductory AI demonstration, Pan
 ## 12. Group Details
 - University: Sai University
 - Course: CDS208 - Emerging Tools and Applications
-- Project group members: [Add all group member names]
-- Faculty guide: [Add faculty name]
-- Submission date: [Add submission date]
-
-Before submission, run the application, test each feature and add screenshots of your own results. Update the group details above.
+- Project group members:
+        1 .  P.Venkata Nani Sidhik
+        2 .  M.Ram
+        3 . V.Sri Chakradhar
+        4 . K.Madan Kumar

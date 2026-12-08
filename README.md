@@ -1,73 +1,64 @@
 # CommunityConnect
+### A Platform for Solving Community Problems
 
-## 1. Project Description
-CommunityConnect is a web-based platform designed to help people identify and solve societal problems.
+## About the Project
 
-Users can report problems, explore reported problems, collaborate by suggesting solutions, and use an AI assistant to analyze problems and recommend possible solutions.
+CommunityConnect is a platform that helps people report problems in their local areas and find possible solutions.
 
-## 2. Objectives
-- Allow users to report societal problems.
-- Help users explore reported problems.
-- Provide AI-based problem analysis and suggestions.
-- Display problem statistics through a dashboard.
-- Encourage community participation and collaboration.
+Users can report problems, view issues reported by others, share suggestions and use the AI Assistant to get possible solutions.
 
-## 3. Technologies Used
-- HTML – Website structure
-- CSS – Website styling
-- JavaScript – Website functionality
-- Python – Data processing
-- Pandas – Data analysis
-- Streamlit – Interactive dashboard
-- AI – Problem analysis and solution recommendations
+## Technologies Used
 
-## 4. Main Features
-1. Home page
-2. Report Problem
+- HTML
+- CSS
+- Python
+- Pandas
+- Streamlit
+- CSV Dataset
+
+## Features
+
+1. Home Page
+2. Report a Problem
 3. Explore Problems
 4. AI Assistant
 5. Community Suggestions
 6. Data Analytics Dashboard
 
-## 5. Project Structure
+## Project Files
 
-```text
-CommunityConnect/
-├── index.html
-├── app.py
-├── requirements.txt
-├── data/
-├── css/
-├── js/
-└── README.md
-```
+- `index.html` – Website welcome page
+- `style.css` – Website design
+- `app.py` – Main Streamlit application
+- `ai_helper.py` – AI problem analysis and suggestions
+- `problems.csv` – Problem dataset
+- `requirements.txt` – Required Python libraries
 
-*Note: Update this structure to match your actual project folders and filenames.*
+## How to Run
 
-## 6. How to Run the Project
-
-### Run the Website
-1. Download or clone the repository.
-2. Open the project folder.
-3. Open `index.html` in a web browser.
-
-### Run the Streamlit Dashboard
-1. Install Python.
-2. Open a terminal in the project folder.
+1. Download or clone this repository.
+2. Open the project folder in VS Code.
 3. Install the required libraries:
 
 ```bash
 pip install -r requirements.txt
 ```
 
-4. Start the dashboard:
+4. Start the application:
 
 ```bash
 streamlit run app.py
 ```
 
-## 7. Expected Outcome
-CommunityConnect provides a platform where people can report societal problems, receive AI-based suggestions, explore community issues, and understand reported problems through data visualization.
+5. Open the application in your browser.
 
-## 8. Conclusion
-CommunityConnect encourages people to work together to identify and solve societal problems using web development, artificial intelligence, and data analytics.
+## Project Team
+
+1. P. Venkata Nani Sidhik
+2. M. Ram
+3. V. Sri Chakradhar
+4. K. Madan Kumar
+
+## Course
+
+Emerging Tools and Applications
